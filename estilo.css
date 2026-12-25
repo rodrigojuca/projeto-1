@@ -1,5 +1,6 @@
 /* Base da página */
 body {
+  margin: 0;
   font-family: Arial, sans-serif;
   color: #222222;
   background-color: #f4f6f9;
@@ -8,9 +9,32 @@ body {
 
 /* Títulos */
 h1 {
-  color: #1f3a5f;
+  margin: 0;
+  color: #ffffff;
 }
 
 h2 {
   color: #2f6db5;
+}
+
+/* Cabeçalho */
+header {
+  padding: 32px 16px;
+  text-align: center;
+  background-color: #1f3a5f;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 700px;
+  margin: 32px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+/* Rodapé */
+footer {
+  padding: 16px;
+  text-align: center;
 }
