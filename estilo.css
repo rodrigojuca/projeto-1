@@ -1,0 +1,16 @@
+/* Base da página */
+body {
+  font-family: Arial, sans-serif;
+  color: #222222;
+  background-color: #f4f6f9;
+  line-height: 1.6;
+}
+
+/* Títulos */
+h1 {
+  color: #1f3a5f;
+}
+
+h2 {
+  color: #2f6db5;
+}
